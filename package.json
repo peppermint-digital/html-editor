@@ -1,7 +1,7 @@
 {
   "name": "@peppermint-digital/html-editor",
   "version": "0.1.0",
-  "description": "A customizable HTML editor component for React and Vue with toolbar, syntax highlighting, sandboxed iframe preview and wikilink autocomplete",
+  "description": "A customizable HTML editor component for React with toolbar, syntax highlighting, sandboxed iframe preview and wikilink autocomplete",
   "exports": {
     "./core": {
       "types": "./dist/core/index.d.ts",
@@ -12,11 +12,6 @@
       "types": "./dist/react/index.d.ts",
       "import": "./dist/react/index.mjs",
       "require": "./dist/react/index.js"
-    },
-    "./vue": {
-      "types": "./dist/vue/index.d.ts",
-      "import": "./dist/vue/index.mjs",
-      "require": "./dist/vue/index.js"
     }
   },
   "files": [
@@ -34,33 +29,23 @@
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0",
     "prism-react-renderer": ">=2.3.0",
-    "lucide-react": ">=0.300.0",
-    "vue": ">=3.3.0",
-    "lucide-vue-next": ">=0.300.0",
-    "prismjs": ">=1.29.0"
+    "lucide-react": ">=0.300.0"
   },
   "peerDependenciesMeta": {
     "react": { "optional": true },
     "react-dom": { "optional": true },
     "prism-react-renderer": { "optional": true },
-    "lucide-react": { "optional": true },
-    "vue": { "optional": true },
-    "lucide-vue-next": { "optional": true },
-    "prismjs": { "optional": true }
+    "lucide-react": { "optional": true }
   },
   "devDependencies": {
-    "@types/prismjs": "^1.26.0",
     "@types/react": "^18.2.0",
     "@types/react-dom": "^18.2.0",
     "lucide-react": "^0.469.0",
-    "lucide-vue-next": "^0.469.0",
     "prism-react-renderer": "^2.4.0",
-    "prismjs": "^1.29.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "tsup": "^8.0.0",
-    "typescript": "^5.3.0",
-    "vue": "^3.5.0"
+    "typescript": "^5.3.0"
   },
   "repository": {
     "type": "git",
@@ -68,7 +53,6 @@
   },
   "keywords": [
     "react",
-    "vue",
     "html",
     "editor",
     "syntax-highlighting",

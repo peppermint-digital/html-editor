@@ -1,6 +1,6 @@
 # @peppermint-digital/html-editor
 
-A customizable HTML editor component for React and Vue with:
+A customizable HTML editor component for React with:
 
 - **Syntax-highlighted source editor** (Prism)
 - **Sandboxed `<iframe>` preview** — script-free by default, safe to render untrusted HTML
@@ -17,11 +17,9 @@ Markdown flattens spatial information. HTML can preserve it — boxes and arrows
 ## Install
 
 ```bash
-npm install @peppermint-digital/html-editor
-# peers (install what you use):
+npm install github:peppermint-digital/html-editor
+# peers:
 npm install react react-dom prism-react-renderer lucide-react
-# or for Vue:
-npm install vue prismjs lucide-vue-next
 ```
 
 ## React
@@ -47,27 +45,12 @@ export function Example() {
 }
 ```
 
-## Vue
-
-```vue
-<script setup lang="ts">
-import { HtmlEditor } from '@peppermint-digital/html-editor/vue';
-import { ref } from 'vue';
-
-const value = ref('<h1>Hello</h1>');
-</script>
-
-<template>
-    <HtmlEditor v-model="value" preview="split" />
-</template>
-```
-
 ## Props
 
 | Prop | Type | Default | Description |
 | ---- | ---- | ------- | ----------- |
-| `value` / `v-model` | `string` | `''` | Current HTML content |
-| `onChange` | `(value: string) => void` | — | Change callback (React) |
+| `value` | `string` | `''` | Current HTML content |
+| `onChange` | `(value: string) => void` | — | Change callback |
 | `placeholder` | `string` | `'Write HTML here...'` | Placeholder text |
 | `className` | `string` | — | Container class |
 | `minHeight` | `string` | `'150px'` | Min height of editor area |
